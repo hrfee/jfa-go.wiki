@@ -5,7 +5,7 @@ pip (to install libsass)
 node.js and npm (for bootstrap4/5, autoprefixer, cleancss, mjml, and postcss)
 ```
 
-If you aren't using [goreleaser](https://goreleaser.com), run each command listed under `before: hooks:` in `.goreleaser.yml`, then `go build`.
+If you aren't using [goreleaser](https://goreleaser.com), you can instead run `make all` to build, which will place it's output in `build/`. If you don't want to use that either, run each command listed under `before: hooks:` in `.goreleaser.yml`, then `go build`.
 
 If you are:
 
