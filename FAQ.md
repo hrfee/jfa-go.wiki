@@ -17,7 +17,7 @@ In this case, `/tmp/jfa-go` is the config directory. Delete it, and run the prog
 
 ## GMail isn't working.
 
-There's a lot of possibilities for this, but the most common seems to be the use of a VPN. Read through [both](https://github.com/hrfee/jellyfin-accounts/issues/15) of [these](https://github.com/hrfee/jfa-go/issues/3) issues before you open one.
+There's a lot of possibilities for this, but the most common seems to be the use of a VPN. Read through [this](https://support.google.com/mail/answer/7126229#zippy=%2Ci-cant-sign-in-to-my-email-client) google support article, and [both](https://github.com/hrfee/jellyfin-accounts/issues/15) of [these](https://github.com/hrfee/jfa-go/issues/3) issues before you open one.
 
 **My other email provider isn't working.**
 
