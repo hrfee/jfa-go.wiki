@@ -1,3 +1,3 @@
-If you'd like to help out and speak a language other than English, you can help translate. Currently this is only supported for the "Create account" user-facing page. Strings are stored in a json file, which you can find [here](https://github.com/hrfee/jfa-go/tree/main/data/lang/form). Copy an existing file to `<country code>-<language code>.json`, modify `"name"` and `"author"` to the name of the language, and your name (or a github/social link) respectively. The keys should hopefully explain what each field is, but you can reference the actual web page to understand what's what.
+If you'd like to help out and speak a language other than English, you can help translate. Visit the [weblate](https://weblate.hrfee.pw) and login with GitHub to start adding. Everything except settings is now translatable.
 
-Submission via Pull request is preferred, but you can also send me an email or comment the file in issue [#12](https://github.com/hrfee/jfa-go/issues/12).
+If you need help, email me or comment on issue [#12](https://github.com/hrfee/jfa-go/issues/12).
