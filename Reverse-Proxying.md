@@ -64,7 +64,7 @@ server {
 ```
 
 **Traefik (subfolder on `/jfa` subfolder)**
-Taken from #53.
+Taken from [#53](https://github.com/hrfee/jfa-go/issues/53).
 ```
   jfa-go:
     # rest of your config
