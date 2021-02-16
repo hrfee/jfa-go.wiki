@@ -1,1 +1,0 @@
-The setting tooltips and program output should be enough to help you get going. An in-depth explanation of settings can be found [here](https://github.com/hrfee/jellyfin-accounts/wiki/Setup), although its missing quite a few new options.
