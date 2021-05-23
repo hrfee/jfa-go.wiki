@@ -1,6 +1,6 @@
 jfa-go can send notifications through Discord. You can also require it on sign-up to add a verification layer to the sign-up process for your server.
 
-To do this, you'll need to create a Discord bot
+To do this, you'll need to create a Discord bot.
 
 ### 1: Create an application
 Visit [discord.com/developers](https://discord.com/developers) and log in. Press the "New Application" Button, enter a name, and press "Create".
