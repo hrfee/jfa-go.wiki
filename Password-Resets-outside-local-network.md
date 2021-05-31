@@ -5,7 +5,6 @@ If you have Jellyfin set up to recognize connections from the LAN network, it wi
     # add to your \`server {\` section
     location /Users/ForgotPassword {
         proxy_pass http://<jellyfin address>/Users/ForgotPassword;
-        # note in 
         proxy_set_header Host $host;
     }
 
