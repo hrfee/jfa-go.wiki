@@ -4,15 +4,15 @@ The Matrix bot uses a normal account, so you can create it however you choose. I
 
 Visit [app.element.io](https://app.element.io), and press "Create account".
 
-<img src="https://raw.githubusercontent.com/hrfee/jfa-go/matrix/images/matrix/1.png" width="50%">
-<img src="https://raw.githubusercontent.com/hrfee/jfa-go/matrix/images/matrix/2.png" width="50%">
+<img src="https://raw.githubusercontent.com/hrfee/jfa-go/main/images/matrix/1.png" width="50%">
+<img src="https://raw.githubusercontent.com/hrfee/jfa-go/main/images/matrix/2.png" width="50%">
 
 ### 2: Add it to jfa-go
 
 Go to Settings and press the "+" button next to Matrix. If you can't see it, make sure messages/notifications are enabled, and matrix is disabled. **If you already have an access token, enable matrix and fill in the details yourself**.
 
-<img src="https://raw.githubusercontent.com/hrfee/jfa-go/matrix/images/matrix/3.png" width="50%">
-<img src="https://raw.githubusercontent.com/hrfee/jfa-go/matrix/images/matrix/4.png" width="50%">
+<img src="https://raw.githubusercontent.com/hrfee/jfa-go/main/images/matrix/3.png" width="50%">
+<img src="https://raw.githubusercontent.com/hrfee/jfa-go/main/images/matrix/4.png" width="50%">
 
 Fill in the:
 * Home server address (If you used the default on element.io, this will be `https://matrix.org`.
